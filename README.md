@@ -1,11 +1,11 @@
-# CodeClone AI — Otonom Ürün Klonlama & Yerelleştirme Stüdyosu
+﻿# CodeClone AI — Otonom Ürün Klonlama & Yerelleştirme Stüdyosu
 
 YZM301 — Yazılım Mühendisliği Gerçekleme ve Test **Ödev 3 (Yeni Deprem Üretmek)** kapsamında geliştirilmiş, **2026 YC RFS / Hacker News** ürün fikirlerini Türkiye pazarına uyarlanmış, KVKK uyumlu, test edilmiş başlangıç mimarilerine dönüştüren etkileşimli web stüdyosu.
 
 - **Canlı Uygulama (GitHub Pages):** `https://grabesss.github.io/codeclone-ai/`
 - **GitHub Repo:** `https://github.com/Grabesss/codeclone-ai`
 - **Mevcut LinkedIn Sunumu:** [YZM301 Ödev 3 — CodeClone AI](https://lnkd.in/p/dCeZv4MM)
-- **Demo Video:** *(yerel kayıt: `demo-video/codeclone-ai-demo.webm`)*
+- **Demo Video:** https://youtu.be/NUq0zhh0APc
 
 ## Ekran Görüntüleri
 | 1. Stüdyo & Mimari Çıktısı | 2. Üretilen Kodlar & SQL Şeması |
